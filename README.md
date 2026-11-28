@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – <Thái Trọng An>, <77482503639>
+# Lab 3 - Ho ten - 77482503639 (sua tren GitHub)
 
 Repo `lab3-<77482503639>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
