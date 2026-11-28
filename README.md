@@ -1,4 +1,6 @@
-# Lab 3 - Thai Trong An - 77482503639 - repo bo nhan
+<<<<<<< HEAD
+# Lab 3 - Ho ten - 77482503639 (sua tren GitHub)
+>>>>>>> 075dbc152839020e9c46412bf196fa031952c813
 
 Repo `lab3-<77482503639>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
